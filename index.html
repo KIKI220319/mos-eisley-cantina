@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mos Eisley Cantina · Tatooine's busiest watering hole</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100 antialiased">
+    <header class="sticky top-0 z-20 border-b border-white/10 bg-slate-900">
+        <nav aria-label="Primary"
+            class="mx-auto flex max-w-6xl flex-col gap-4 px-6 py-4 md:flex-row md:items-center md:justify-between">
+            <a href="#"
+                class="flex items-center gap-3 rounded-lg font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-violet-400">
+                <span aria-hidden="true"
+                    class="flex size-8 items-center justify-center rounded-lg bg-violet-600 text-sm font-bold">M</span>
+                Mos Eisley Cantina
+            </a>
+            <ul class="flex flex-wrap items-center gap-x-6 gap-y-3">
+                <li><a href="#features"
+                        class="rounded-sm text-sm font-medium text-slate-300 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-violet-400">Features</a>
+                </li>
+                <li><a href="#menu"
+                        class="rounded-sm text-sm font-medium text-slate-300 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-violet-400">Menu</a>
+                </li>
+                <li><a href="#music"
+                        class="rounded-sm text-sm font-medium text-slate-300 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-violet-400">Live
+                        music</a></li>
+                <li><a href="#signin"
+                        class="rounded-sm text-sm font-medium text-slate-300 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-violet-400">Sign
+                        in</a></li>
+                <li><a href="#reserve"
+                        class="inline-flex items-center rounded-lg bg-violet-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-violet-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-400">Reserve
+                        a booth</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section aria-labelledby="hero-title" class="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-6 py-16 md:grid-cols-2 md:py-24">
+            <div class="flex flex-col gap-6">
+                <p class="w-fit rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium text-slate-300">Open every night, 3 ABY</p>
+                <h1 id="hero-title" class="text-4xl font-bold tracking-tight text-white md:text-6xl">Find your watering hole on <span>Tatooine</span></h1>
+                <p class="max-w-xl text-lg text-slate-300">Live music every night, smugglers welcome in the back booths, and droids: please check the house
+                    policy at the door.</p>
+                <div>
+                    <a href="#reserve">Reserve a booth</a>
+                    <a href="#music">See live music</a>
+                </div>
+                <dl>
+                    <div>
+                        <dt>Booths</dt>
+                        <dd>48</dd>
+                    </div>
+                    <div>
+                        <dt>Live bands</dt>
+                        <dd>7 / week</dd>
+                    </div>
+                    <div>
+                        <dt>Open since</dt>
+                        <dd>5 BBY</dd>
+                    </div>
+                </dl>
+            </div>
+            <figure>
+                <img class="aspect-[4/5] w-full object-cover" src="https://product-builder-fullstack.s3.eu-west-3.amazonaws.com/M02_Web-Foundation/unsplash-cantina.jpeg" alt="Bottles lined up on a bar shelf, lit in warm orange light"/>
+                <figcaption>
+                    <div>
+                        <p>Tonight at the Cantina</p>
+                        <p>Figrin D'an &amp; the Modal Nodes</p>
+                    </div>
+                    <span>Live</span>
+                </figcaption>
+            </figure>
+        </section>
+    </main>
+</body>
+
+</html>
