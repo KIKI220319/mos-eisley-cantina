@@ -1,0 +1,46 @@
+/* Drinks menu, kept from the previous website of the Mos Eisley Cantina */
+/* Fixed: every rule is scoped to .menu so it no longer reaches the Tailwind page */
+
+.menu {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2.5rem;
+  border: 1px solid rgba(251, 191, 36, 0.3);
+  border-radius: 1rem;
+  background-color: rgba(120, 53, 15, 0.15);
+}
+
+.menu a {
+  color: #f59e0b;
+  text-decoration: underline;
+}
+
+.menu h2 {
+  margin-bottom: 1.5rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+  color: #fbbf24;
+  text-align: center;
+}
+
+.menu-list {
+  list-style: none;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 0;
+  border-bottom: 1px dashed rgba(251, 191, 36, 0.3);
+}
+
+.menu-item .price {
+  color: #fbbf24;
+  font-weight: 700;
+}
+
+.menu-note {
+  margin-top: 1.5rem;
+  font-size: 0.875rem;
+  color: #cbd5e1;
+}
